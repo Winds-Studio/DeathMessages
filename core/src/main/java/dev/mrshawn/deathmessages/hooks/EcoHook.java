@@ -8,7 +8,7 @@ import org.bukkit.inventory.ItemStack;
 public class EcoHook {
 
     public ItemStack getEcoEnchantsItem(ItemStack i, Player player) {
-        return Display.displayAndFinalize(i, player);
+        return Display.displayAndFinalize(i.clone(), player);
     }
 
     // EcoEnchants item has no specific pdc data
